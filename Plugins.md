@@ -128,7 +128,7 @@ these should be implemented as class libraries (.dll assembly files) targeting .
 
 `PluginManager.RegisterPlugin` is a nice way to interactively develop and test plugins through FSI.
 
-The out-of-the-box PropertyGrid (FsEye.PropertyGrid.Plugin/PropertyGridPlugin.fs) and TreeView (FsEye.TreeView.Plugin/TreeViewPlugin.fs) plugins may service as an implementation reference.
+The out-of-the-box `PropertyGrid` (FsEye.PropertyGrid.Plugin/PropertyGridPlugin.fs) and `TreeView` (FsEye.TreeView.Plugin/TreeViewPlugin.fs) plugins may service as an implementation reference.
 
 If you are developing a plugin, we'd be interested to hear about it! Eventually, we plan to have a "PluginGallery" wiki page to feature links to 3rd party FsEye plugins.
 
