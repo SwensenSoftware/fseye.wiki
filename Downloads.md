@@ -1,3 +1,3 @@
-[Downloads are now hosted by Swensen Software](http://www.swensensoftware.com/fseye) (Google Code no longer offers this service).
+[Downloads](http://www.swensensoftware.com/fseye) are host by Swensen Software.
 
-[NuGet packages are also available.](https://www.nuget.org/packages/FsEye)
+[NuGet packages] (https://www.nuget.org/packages/FsEye) are also available.
