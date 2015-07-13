@@ -1,3 +1,7 @@
+_This page is deprecated. See [Plugins](../Plugins) for the most recent documentation on the plugin system introduced by FsEye 2.x_
+
+---
+
 # Introduction #
 
 This wiki page is dedicated to documenting the current FsEye 2.0.0 beta release.
