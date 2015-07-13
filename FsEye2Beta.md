@@ -1,4 +1,4 @@
-_This page is deprecated. See [Plugins](../Plugins) for the most recent documentation on the plugin system introduced by FsEye 2.x_
+_This page is deprecated. See [Plugins](../wiki/Plugins) for the most recent documentation on the plugin system introduced by FsEye 2.x_
 
 ---
 
