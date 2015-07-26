@@ -152,5 +152,5 @@ If you are developing a plugin, we'd be interested to hear about it! Eventually,
 
 # Screenshots #
 
-![https://fseye.googlecode.com/svn/images/v2beta-screenshot-sendto.png](https://fseye.googlecode.com/svn/images/v2beta-screenshot-sendto.png)
-![https://fseye.googlecode.com/svn/images/v2beta-screenshot-close.png](https://fseye.googlecode.com/svn/images/v2beta-screenshot-close.png)
+![send to screen shot](http://www.swensensoftware.com/static/fseye/v2beta-screenshot-sendto.png)
+![close screen shot](http://www.swensensoftware.com/static/fseye/v2beta-screenshot-close.png)
